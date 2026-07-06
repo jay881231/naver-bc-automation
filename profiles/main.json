@@ -1,0 +1,7 @@
+{
+  "key": "main",
+  "name": "메인 블로그",
+  "naverBlogId": "keepthemental",
+  "shoppingConnectLinksUrl": "https://brandconnect.naver.com/955896450098176/affiliate/products-link",
+  "sessionFile": "playwright/storage/naver-main-session.json"
+}

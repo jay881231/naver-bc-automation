@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Environment variables (민감정보 포함)
+.env
+.env.local
+.env.*.local
+
+# Database
+prisma/dev.db
+prisma/dev.db-journal
+prisma/prisma/
+*.db
+*.db-journal
+
+# Playwright 세션 (로그인 정보)
+playwright/storage/
+playwright/storage/*.json
+
+# 임시 이미지 파일
+temp_images/
+temp_images/*.jpg
+temp_images/*.png
+
+# Next.js
+.next/
+out/
+
+# Build
+dist/
+build/
+tsconfig.tsbuildinfo
+
+# 런타임 임시 파일
+tmp/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

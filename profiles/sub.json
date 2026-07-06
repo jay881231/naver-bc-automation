@@ -1,0 +1,7 @@
+{
+  "key": "sub",
+  "name": "서브 블로그",
+  "naverBlogId": "zoomoney1231",
+  "shoppingConnectLinksUrl": "https://brandconnect.naver.com/957770960603808/affiliate/products-link",
+  "sessionFile": "playwright/storage/naver-sub-session.json"
+}
